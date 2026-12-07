@@ -29,5 +29,5 @@ Gem::Specification.new do |s|
   s.extra_rdoc_files = %w[README.md Changelog.md]
   s.require_paths = %w[lib]
 
-  s.files = `git ls-files -- lib Changelog.md LICENSE README.md`.split("\n")
+  s.files = `git ls-files -- lib .yardopts Changelog.md LICENSE README.md`.split("\n")
 end
