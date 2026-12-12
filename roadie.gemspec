@@ -29,5 +29,5 @@ Gem::Specification.new do |s|
   s.extra_rdoc_files = %w[README.md Changelog.md]
   s.require_paths = %w[lib]
 
-  s.files = `git ls-files`.split("\n")
+  s.files = %w[LICENSE .yardopts] + Dir.glob("lib/**/*.rb") + s.extra_rdoc_files
 end
